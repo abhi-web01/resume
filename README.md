@@ -1,2 +1,2 @@
 # portfolio
-my resume from complete html course
+my portfolio from complete html course
